@@ -1,1 +1,5 @@
 txt
+
+"feat :create about page"
+"fix: addressed some issue"
+"refactor: change code structure"
